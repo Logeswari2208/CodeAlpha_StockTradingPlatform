@@ -1,15 +1,62 @@
-# CodeAlpha_StockTradingPlatform
+📈 Stock Trading Platform
 
-A Java-based Stock Trading Platform with GUI that allows users to view market data, buy and sell stocks, manage their portfolio, track transactions, and update stock prices.
+A Java-based desktop application designed to manage stock trading activities through a user-friendly graphical interface.
 
-Features:
+📌 Project Overview
 
-- Display Market Data
-- Buy and Sell Stocks
-- View Portfolio
-- Transaction History
+The Stock Trading Platform is a Java Swing-based application that allows users to manage their stock trading activities easily. Users can register, log in, view available stocks, buy and sell stocks, and manage their investment portfolio.
+
+The application also provides transaction history, balance management, profit and loss tracking, and data storage facilities.
+
+⭐ Key Features
+
+👤 User Management
+
+- New User Registration
+- Secure Login
+- Username and Password
+- Logout Confirmation
+
+📊 Stock Management
+
+- View Available Stocks
+- Display Stock Prices
 - Update Stock Prices
-- Balance Management
+- Buy and Sell Stocks
 
-Technology: 
-Java, Java Swing, OOP  
+💼 Portfolio Management
+
+- View Owned Stocks
+- Track Stock Quantity
+- Monitor Investment Details
+
+📜 Transaction Management
+
+- View Transaction History
+- Track Buy and Sell Transactions
+- Display Transaction Details
+
+💰 Balance Management
+
+- Check Available Balance
+- Automatic Balance Updates
+- Profit and Loss Tracking
+
+💾 Data Management
+
+- Save User and Transaction Details
+- Load Previously Saved Data
+- File-Based Data Storage
+
+🛠️ Technologies Used
+
+- Java
+- Java Swing
+- Java AWT
+- Object-Oriented Programming (OOP)
+- File Handling
+- Collections Framework
+
+🎯 Project Objective
+
+To develop a simple and interactive stock trading application that helps users perform trading operations, manage their portfolios, and track their transactions efficiently.
